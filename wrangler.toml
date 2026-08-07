@@ -1,0 +1,7 @@
+name = "saramin-proxy"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# ★ 절대 이 파일에 access-key/시크릿 값을 직접 적지 마세요.
+# 아래 명령으로 등록하면 Cloudflare가 암호화된 저장소에 보관합니다:
+#   wrangler secret put SARAMIN_ACCESS_KEY
